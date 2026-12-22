@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travis Fitness Consulting | Private fitness consulting in Columbus, Ohio</title>
+<meta name="description" content="Private fitness consulting for gyms, hotels and individuals in Columbus, Ohio. Personal attention, body composition data and a plan that fits real life.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Travis Fitness Consulting">
+<meta property="og:description" content="A higher standard. A more personal path forward.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero-studio.jpg">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23121110'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23C8A97E'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
+<style>
+/* ---------- Tokens ---------- */
+:root{
+  --night:#121110; --night-2:#1A1816; --night-3:#24211E;
+  --ivory:#F2ECE3; --ivory-2:#BDB4A7; --ivory-3:#8C8478;
+  --bone:#F4F0EA; --bone-2:#EAE3D8; --ink:#161412; --ink-2:#4E4842; --ink-3:#7A7168;
+  --gold:#C8A97E; --gold-2:#A88A5F; --gold-soft:rgba(200,169,126,0.14);
+  --line-d:rgba(242,236,227,0.12); --line-l:#DDD4C7;
+
+  --s-25:2px; --s-50:4px; --s-75:8px; --s-100:12px; --s-200:16px; --s-300:24px;
+  --s-400:32px; --s-500:40px; --s-600:48px; --s-700:64px; --s-800:80px; --s-900:96px;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-xl:12px; --r-2xl:16px; --r-3xl:24px; --r-full:9999px;
+
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --z-raised:10; --z-menu:40; --z-nav:50; --z-banner:70;
+  --serif:"Bodoni Moda",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--ivory);font-family:"Manrope",system-ui,sans-serif;font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,h4,p,dl,dd,ol,ul,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3,h4{text-wrap:balance;font-weight:400}
+p,dd,li{text-wrap:pretty}
+.tnum{font-variant-numeric:tabular-nums}
+::selection{background:var(--gold);color:var(--night)}
+
+/* ---------- Text styles ---------- */
+.display{font-family:var(--serif);font-size:72px;line-height:72px;font-weight:400;letter-spacing:-0.02em}
+.heading-1{font-family:var(--serif);font-size:60px;line-height:60px;font-weight:400;letter-spacing:-0.02em}
+.heading-2{font-family:var(--serif);font-size:48px;line-height:48px;font-weight:400;letter-spacing:-0.015em}
+.heading-3{font-family:var(--serif);font-size:36px;line-height:40px;font-weight:400;letter-spacing:-0.01em}
+.heading-5{font-family:var(--serif);font-size:24px;line-height:32px;font-weight:400}
+.serif-num{font-family:var(--serif);font-weight:400}
+em,.accent{font-style:italic;color:var(--gold)}
+.light em,.light .accent{color:var(--gold-2)}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.body-lg{font-size:18px;line-height:28px;font-weight:400}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-1{font-size:14px;line-height:20px;font-weight:500}
+.caption-2{font-size:14px;line-height:20px;font-weight:400}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--ivory-2)}
+.light .muted{color:var(--ink-2)}
+
+/* ---------- Layout ---------- */
+.container{max-width:1240px;margin-inline:auto;padding-inline:var(--s-400)}
+section{padding-block:var(--s-900) calc(var(--s-900) + var(--s-200))}
+section[id]{scroll-margin-top:var(--s-700)}
+.light{background:var(--bone);color:var(--ink)}
+.eyebrow{display:inline-flex;align-items:center;gap:var(--s-100);color:var(--gold)}
+.eyebrow::before{content:"";width:var(--s-300);height:1px;background:currentColor}
+.light .eyebrow{color:var(--gold-2)}
+
+/* ---------- Review banner, skip link ---------- */
+.review-banner{position:relative;z-index:var(--z-banner);background:#0B0A09;color:var(--ivory-2);text-align:center;padding:var(--s-75) var(--s-200);border-bottom:1px solid var(--line-d)}
+.review-banner strong{color:var(--gold);font-weight:600}
+.skip{position:absolute;left:var(--s-200);top:-64px;z-index:100;background:var(--ivory);color:var(--night);padding:var(--s-75) var(--s-100);border-radius:var(--r-full);text-decoration:none;transition:transform 300ms var(--ease)}
+.skip:focus{transform:translateY(80px)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:var(--r-sm)}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:var(--s-75);padding:var(--s-75) var(--s-200);border-radius:var(--r-full);text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform 500ms var(--ease),background-color 300ms var(--ease),border-color 300ms var(--ease),color 300ms var(--ease)}
+.btn i{font-size:16px;transition:transform 500ms var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover i{transform:translate(2px,-2px)}
+.btn:active{transform:scale(0.98)}
+.btn-gold{background:var(--gold);color:var(--night)}
+.btn-gold:hover{background:#D6BA92}
+.btn-line{color:var(--ivory);border-color:rgba(242,236,227,0.32)}
+.btn-line:hover{border-color:var(--ivory)}
+.btn-ink{background:var(--ink);color:var(--bone)}
+.btn-ink:hover{background:#2A2622}
+.text-link{display:inline-flex;align-items:center;gap:var(--s-75);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:var(--s-25);transition:color 300ms var(--ease)}
+.text-link i{transition:transform 500ms var(--ease)}
+.text-link:hover i{transform:translateX(4px)}
+
+/* ---------- Navigation ---------- */
+.nav-wrap{position:fixed;top:calc(var(--s-200) + 36px);left:0;right:0;z-index:var(--z-nav);display:flex;justify-content:center;padding-inline:var(--s-200);transition:transform 500ms var(--ease)}
+.scrolled .nav-wrap{transform:translateY(-36px)}
+.nav{display:flex;align-items:center;gap:var(--s-500);padding:var(--s-75) var(--s-75) var(--s-75) var(--s-300);border-radius:var(--r-full);background:rgba(18,17,16,0.55);border:1px solid var(--line-d);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);transition:background-color 500ms var(--ease)}
+.scrolled .nav{background:rgba(18,17,16,0.82)}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.brand .wm{font-family:var(--serif);font-size:20px;line-height:20px;letter-spacing:0.3em}
+.brand .sub{font-size:8px;line-height:12px;letter-spacing:0.32em;color:var(--ivory-2);margin-top:var(--s-50)}
+.nav-links{display:flex;gap:var(--s-300)}
+.nav-links a{text-decoration:none;color:var(--ivory-2);transition:color 300ms var(--ease);position:relative;padding-block:var(--s-50)}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 500ms var(--ease)}
+.nav-links a:hover,.nav-links a[aria-current="true"]{color:var(--ivory)}
+.nav-links a[aria-current="true"]::after{transform:scaleX(1)}
+.menu-toggle{display:none;width:40px;height:40px;border-radius:var(--r-full);border:1px solid var(--line-d);background:transparent;color:var(--ivory);cursor:pointer;position:relative}
+.menu-toggle span{position:absolute;left:12px;right:12px;height:1.5px;background:currentColor;transition:transform 500ms var(--ease)}
+.menu-toggle span:first-child{top:16px}.menu-toggle span:last-child{top:22px}
+.menu-open .menu-toggle span:first-child{transform:translateY(3px) rotate(45deg)}
+.menu-open .menu-toggle span:last-child{transform:translateY(-3px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:var(--z-menu);background:rgba(18,17,16,0.94);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);display:flex;flex-direction:column;justify-content:center;gap:var(--s-300);padding:var(--s-900) var(--s-400) var(--s-600);opacity:0;pointer-events:none;transition:opacity 500ms var(--ease)}
+.menu-open .mobile-menu{opacity:1;pointer-events:auto}
+.mobile-menu a{text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity 500ms var(--ease),transform 500ms var(--ease)}
+.mobile-menu .btn{align-self:flex-start;margin-top:var(--s-300)}
+.menu-open .mobile-menu a{opacity:1;transform:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100dvh;display:flex;align-items:flex-end;overflow:hidden;padding:calc(var(--s-900) + var(--s-800)) 0 var(--s-700)}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.12);transition:transform 2400ms var(--ease)}
+.loaded .hero-media img{transform:scale(1.02)}
+.loaded .hero-media img.drift{animation:drift 26s var(--ease) infinite alternate}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.08) translate(-1%,-1%)}}
+.hero-shade{position:absolute;inset:0;background:rgba(12,11,10,0.52)}
+.hero-inner{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--s-600);align-items:end}
+.hero h1{margin-top:var(--s-300)}
+.hero .lede{margin-top:var(--s-300);max-width:520px;color:var(--ivory-2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:var(--s-200);margin-top:var(--s-500);align-items:center}
+.settings{display:flex;flex-wrap:wrap;gap:var(--s-100) var(--s-300);margin-top:var(--s-600);padding-top:var(--s-300);border-top:1px solid var(--line-d);color:var(--ivory-2)}
+.js .enter{opacity:0;transform:translateY(24px);transition:opacity 1000ms var(--ease),transform 1000ms var(--ease)}
+.js .loaded .enter{opacity:1;transform:none}
+.js .loaded .enter:nth-child(2){transition-delay:120ms}.js .loaded .enter:nth-child(3){transition-delay:240ms}
+.js .loaded .enter:nth-child(4){transition-delay:360ms}.js .loaded .enter:nth-child(5){transition-delay:480ms}
+.js .loaded .proof-card.enter{transition-delay:800ms}
+
+/* Proof card */
+.proof-card{justify-self:end;width:100%;max-width:380px;padding:var(--s-300);border-radius:var(--r-3xl);background:rgba(26,24,22,0.62);border:1px solid var(--line-d);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.proof-top{display:flex;justify-content:space-between;align-items:center;color:var(--ivory-2)}
+.live-dot{display:inline-flex;align-items:center;gap:var(--s-75)}
+.live-dot::before{content:"";width:8px;height:8px;border-radius:var(--r-full);background:var(--gold);box-shadow:0 0 0 0 rgba(200,169,126,0.6);animation:pulse 2400ms var(--ease) infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(200,169,126,0.55)}100%{box-shadow:0 0 0 10px rgba(200,169,126,0)}}
+.proof-num{display:flex;align-items:baseline;gap:var(--s-100);margin-top:var(--s-200)}
+.proof-num .big{font-family:var(--serif);font-size:60px;line-height:60px}
+.proof-num .from{color:var(--ivory-3);text-decoration:line-through;text-decoration-color:rgba(200,169,126,0.6)}
+.spark{margin-top:var(--s-200);width:100%;height:72px;overflow:visible}
+.spark path.line{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 2200ms var(--ease) 1200ms}
+.spark path.area{fill:var(--gold-soft);opacity:0;transition:opacity 1200ms var(--ease) 2400ms}
+.loaded .spark path.line{stroke-dashoffset:0}
+.loaded .spark path.area{opacity:1}
+.spark circle{fill:var(--gold)}
+.proof-foot{display:flex;justify-content:space-between;margin-top:var(--s-100);color:var(--ivory-3)}
+
+/* ---------- Marquee ---------- */
+.marquee{overflow:hidden;border-block:1px solid var(--line-d);padding-block:var(--s-300);background:var(--night)}
+.marquee-track{display:flex;gap:var(--s-500);width:max-content;animation:marquee 48s linear infinite}
+.marquee-track span{display:inline-flex;align-items:center;gap:var(--s-500);white-space:nowrap;color:var(--ivory-2)}
+.marquee-track span::after{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--gold)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- Reveals ---------- */
+.js .reveal{opacity:0;transform:translateY(32px);transition:opacity 800ms var(--ease),transform 800ms var(--ease)}
+.js .reveal.is-in{opacity:1;transform:none}
+.js .reveal[data-delay="1"]{transition-delay:100ms}.js .reveal[data-delay="2"]{transition-delay:200ms}.js .reveal[data-delay="3"]{transition-delay:300ms}
+.photo{position:relative;overflow:hidden;border-radius:var(--r-3xl);background:var(--night-3)}
+.photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 1600ms var(--ease)}
+.photo .cover{position:absolute;inset:0;background:var(--night);transform-origin:top;transition:transform 1200ms var(--ease)}
+.light .photo .cover{background:var(--bone)}
+.is-in .photo img,.photo.is-in img{transform:scale(1)}
+.is-in .photo .cover,.photo.is-in .cover{transform:scaleY(0)}
+
+/* ---------- Statement ---------- */
+.statement{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:var(--s-700);align-items:start}
+.statement p.body-lg{margin-top:var(--s-300);max-width:620px;color:var(--ivory-2)}
+
+/* ---------- Services ---------- */
+.sec-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--s-700);align-items:end;margin-bottom:var(--s-800)}
+.sec-head h2{margin-top:var(--s-200)}
+.service{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--s-800);align-items:center;padding-block:var(--s-700);border-top:1px solid var(--line-l)}
+.service:nth-of-type(even) .photo{order:2}
+.service .photo{aspect-ratio:4/5}
+.service .num{font-family:var(--serif);font-size:96px;line-height:96px;color:var(--gold-2);opacity:0.5}
+.service h3{margin-top:var(--s-200)}
+.service p.body-lg{margin-top:var(--s-200);color:var(--ink-2);max-width:520px}
+.service ul{margin-top:var(--s-400);border-top:1px solid var(--line-l)}
+.service li{display:flex;align-items:center;gap:var(--s-100);padding-block:var(--s-200);border-bottom:1px solid var(--line-l)}
+.service li i{color:var(--gold-2);font-size:20px}
+.service .text-link{margin-top:var(--s-400)}
+
+/* ---------- Tagline ---------- */
+.tagline{padding-block:calc(var(--s-900) + var(--s-400))}
+.tagline p{max-width:980px;margin-inline:auto;text-align:center}
+.tagline .w{color:rgba(242,236,227,0.22);transition:color 600ms var(--ease)}
+.tagline .w.on{color:var(--ivory)}
+.tagline .w.gold.on{color:var(--gold);font-style:italic}
+
+/* ---------- Technology ---------- */
+.tech-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:var(--s-800);align-items:start}
+.tech-grid .photo{aspect-ratio:4/3;position:sticky;top:calc(var(--s-900) + var(--s-200))}
+.tools{border-top:1px solid var(--line-d)}
+.tool{display:grid;grid-template-columns:48px minmax(0,1fr);gap:var(--s-200);padding-block:var(--s-400);border-bottom:1px solid var(--line-d)}
+.tool .ico{width:48px;height:48px;border-radius:var(--r-full);border:1px solid rgba(200,169,126,0.35);display:grid;place-items:center;color:var(--gold);font-size:22px;transition:background-color 500ms var(--ease),color 500ms var(--ease)}
+.tool:hover .ico{background:var(--gold);color:var(--night)}
+.tool p{margin-top:var(--s-75);color:var(--ivory-2)}
+
+/* Progress chart */
+.progress{margin-top:var(--s-800);padding:var(--s-600);border-radius:var(--r-3xl);background:var(--night-2);border:1px solid var(--line-d)}
+.progress-head{display:flex;justify-content:space-between;align-items:end;gap:var(--s-400);flex-wrap:wrap}
+.progress-head h3{margin-top:var(--s-100)}
+.progress-stats{display:flex;gap:var(--s-600)}
+.stat .v{font-family:var(--serif);font-size:48px;line-height:48px;color:var(--ivory)}
+.stat .v small{font-size:24px}
+.stat .l{margin-top:var(--s-75);color:var(--ivory-3)}
+.chart{margin-top:var(--s-600);width:100%;height:auto;overflow:visible}
+.chart .grid line{stroke:var(--line-d)}
+.chart .grid text,.chart .axis text{fill:var(--ivory-3);font-family:"Manrope",sans-serif;font-size:12px}
+.chart .curve{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2400ms var(--ease)}
+.chart .area{fill:var(--gold-soft);opacity:0;transition:opacity 1200ms var(--ease) 1600ms}
+.chart .pt{opacity:0;transition:opacity 600ms var(--ease)}
+.chart .pt circle.ring{fill:var(--night-2);stroke:var(--gold);stroke-width:2}
+.chart .pt text{fill:var(--ivory);font-family:"Bodoni Moda",serif;font-size:22px}
+.chart .pt text.note{fill:var(--ivory-3);font-family:"Manrope",sans-serif;font-size:12px}
+.chart .dexa line{stroke:var(--gold);stroke-dasharray:3 5;opacity:0.6}
+.chart .dexa text{fill:var(--gold);font-family:"Manrope",sans-serif;font-size:12px;font-weight:600;letter-spacing:0.12em}
+.chart .dexa{opacity:0;transition:opacity 800ms var(--ease) 1400ms}
+.progress.is-in .curve{stroke-dashoffset:0}
+.progress.is-in .area,.progress.is-in .dexa{opacity:1}
+.progress.is-in .pt{opacity:1}
+.progress.is-in .pt.p2{transition-delay:900ms}.progress.is-in .pt.p3{transition-delay:2100ms}
+.progress .fine{margin-top:var(--s-300);color:var(--ivory-3)}
+
+/* ---------- Approach ---------- */
+.approach{background:var(--night-2)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-400);margin-top:var(--s-800);position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:28px;height:1px;background:var(--line-d)}
+.steps .fill{position:absolute;left:0;right:0;top:28px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 2000ms var(--ease)}
+.steps.is-in .fill{transform:scaleX(1)}
+.step .dot{width:56px;height:56px;border-radius:var(--r-full);background:var(--night-2);border:1px solid rgba(200,169,126,0.45);display:grid;place-items:center;position:relative;font-family:var(--serif);font-size:20px;color:var(--gold)}
+.step h3{margin-top:var(--s-400)}
+.step p{margin-top:var(--s-100);color:var(--ivory-2);max-width:320px}
+.approach-foot{display:flex;justify-content:space-between;align-items:center;gap:var(--s-300);flex-wrap:wrap;margin-top:var(--s-800);padding-top:var(--s-400);border-top:1px solid var(--line-d)}
+
+/* ---------- Meet Travis ---------- */
+.story-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s-800);align-items:start}
+.story-grid figure{position:sticky;top:calc(var(--s-900) + var(--s-200))}
+.story-grid .photo{aspect-ratio:4/5}
+.story-grid figcaption{margin-top:var(--s-100);color:var(--ink-3)}
+.story h2{margin-top:var(--s-200)}
+.story .sub{margin-top:var(--s-200);color:var(--ink-2)}
+.story h3{margin-top:var(--s-600);color:var(--ink)}
+.story-body{margin-top:var(--s-200);display:grid;gap:var(--s-200);color:var(--ink-2);max-width:640px}
+.milestones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-200);margin-top:var(--s-500)}
+.milestone{padding:var(--s-300);border-radius:var(--r-2xl);background:var(--bone-2)}
+.milestone .k{color:var(--gold-2)}
+.milestone .v{margin-top:var(--s-75);font-family:var(--serif);font-size:30px;line-height:36px;color:var(--ink)}
+.milestone .d{margin-top:var(--s-50);color:var(--ink-2)}
+.story .pool{margin-top:var(--s-500);aspect-ratio:3/2}
+.signoff{display:flex;align-items:center;gap:var(--s-200);margin-top:var(--s-500);padding-top:var(--s-300);border-top:1px solid var(--line-l)}
+.signoff .sig{font-family:var(--serif);font-style:italic;font-size:36px;line-height:40px;color:var(--ink)}
+
+/* ---------- Contact ---------- */
+.contact{position:relative;overflow:hidden}
+.contact-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s-800);align-items:start}
+.contact h2{margin-top:var(--s-200)}
+.contact .lede{margin-top:var(--s-300);color:var(--ivory-2);max-width:440px}
+.details{margin-top:var(--s-500);display:grid;gap:var(--s-200)}
+.details li{display:flex;gap:var(--s-100);align-items:center;color:var(--ivory-2)}
+.details i{color:var(--gold);font-size:20px}
+.details a{text-decoration:none;border-bottom:1px solid var(--line-d)}
+.form-card{padding:var(--s-500);border-radius:var(--r-3xl);background:var(--night-2);border:1px solid var(--line-d)}
+.preview-note{display:flex;gap:var(--s-100);align-items:flex-start;padding:var(--s-200);border-radius:var(--r-xl);background:var(--gold-soft);color:var(--ivory)}
+.preview-note i{color:var(--gold);font-size:20px;flex:none}
+.fields{display:grid;gap:var(--s-300);margin-top:var(--s-400)}
+.field{display:flex;flex-direction:column;gap:var(--s-75)}
+.field label{color:var(--ivory-2)}
+.field input{font-family:inherit;font-size:16px;line-height:24px;color:var(--ivory);background:transparent;border:none;border-bottom:1px solid rgba(242,236,227,0.24);padding:var(--s-100) 0;border-radius:0;transition:border-color 300ms var(--ease)}
+.field input:focus{outline:none;border-color:var(--gold)}
+.field-error{display:none;color:#E3A48F}
+.field.invalid .field-error{display:block}
+.field.invalid input{border-color:#E3A48F}
+.form-actions{display:flex;align-items:center;gap:var(--s-200);flex-wrap:wrap;margin-top:var(--s-500)}
+.form-result{display:none;margin-top:var(--s-300);padding:var(--s-200);border-radius:var(--r-xl);border:1px solid var(--line-d);color:var(--ivory-2)}
+.form-result.show{display:block}
+.form-result strong{color:var(--ivory)}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--line-d);padding-block:var(--s-600)}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s-300);flex-wrap:wrap}
+.foot p{margin-top:var(--s-100)}
+.foot nav{display:flex;gap:var(--s-300);flex-wrap:wrap;color:var(--ivory-3)}
+.foot nav a{text-decoration:none;color:var(--ivory-2)}
+.foot nav a:hover{color:var(--ivory)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1100px){
+  .nav-links{display:none}
+  .nav .btn{display:none}
+  .menu-toggle{display:block}
+  .nav{gap:var(--s-300)}
+}
+@media (max-width:960px){
+  .display{font-size:60px;line-height:60px}
+  .heading-1{font-size:48px;line-height:48px}
+  .heading-2{font-size:36px;line-height:40px}
+  .hero-inner,.statement,.sec-head,.service,.tech-grid,.story-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-inner{gap:var(--s-500)}
+  .proof-card{justify-self:start}
+  .service{gap:var(--s-400)}
+  .service:nth-of-type(even) .photo{order:0}
+  .tech-grid .photo,.story-grid figure{position:static}
+  .steps{grid-template-columns:minmax(0,1fr);gap:var(--s-500)}
+  .steps::before,.steps .fill{left:28px;right:auto;top:0;bottom:0;width:1px;height:auto}
+  .steps .fill{transform:scaleY(0);transform-origin:top}
+  .steps.is-in .fill{transform:scaleY(1)}
+  .step{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:var(--s-300)}
+  .step h3{margin-top:var(--s-100)}
+  .step p{grid-column:2}
+  .sec-head{gap:var(--s-300);margin-bottom:var(--s-500)}
+}
+@media (max-width:640px){
+  .container{padding-inline:var(--s-300)}
+  section{padding-block:var(--s-800) var(--s-900)}
+  .display{font-size:48px;line-height:48px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:30px;line-height:36px}
+  .body-lg{font-size:16px;line-height:24px}
+  .hero{padding-top:calc(var(--s-900) + var(--s-700))}
+  .proof-num .big{font-size:48px;line-height:48px}
+  .service .num{font-size:60px;line-height:60px}
+  .progress{padding:var(--s-300)}
+  .progress-stats{gap:var(--s-400)}
+  .stat .v{font-size:36px;line-height:40px}
+  .milestones{grid-template-columns:minmax(0,1fr)}
+  .form-card{padding:var(--s-300)}
+  .brand .wm{font-size:18px;letter-spacing:0.26em}
+  .chart .pt text{font-size:44px}
+  .chart .axis text{font-size:30px}
+  .chart .dexa text{font-size:28px}
+  .chart .grid text,.chart .pt text.note{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important}
+  .js .reveal,.js .enter,.mobile-menu a{transform:none !important;transition:opacity 300ms linear !important}
+  .hero-media img,.photo img{transform:none !important;transition:none !important}
+  .photo .cover{display:none}
+  .spark path.line,.chart .curve{stroke-dashoffset:0 !important;transition:none !important}
+  .spark path.area,.chart .area,.chart .pt,.chart .dexa{opacity:1 !important;transition:none !important}
+  .steps .fill{transform:none !important;transition:none !important}
+  .marquee-track{animation:none !important}
+}
+</style>
+</head>
+<body class="no-js" id="top">
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="review-banner caption-1"><strong>Design concept for review.</strong> This is not the live Travis Fitness Consulting website.</div>
+
+<div class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Travis Fitness Consulting, back to top"><span class="wm">TRAVIS</span><span class="sub">FITNESS CONSULTING</span></a>
+    <div class="nav-links body-5">
+      <a href="#services">Who we serve</a>
+      <a href="#technology">Technology</a>
+      <a href="#approach">Approach</a>
+      <a href="#story">Meet Travis</a>
+    </div>
+    <a class="btn btn-gold button-sm" href="#contact">Begin a conversation <i class="ph-light ph-arrow-up-right" aria-hidden="true"></i></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+  </nav>
+</div>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <a class="heading-3" href="#services">Who we serve</a>
+  <a class="heading-3" href="#technology">Technology</a>
+  <a class="heading-3" href="#approach">Approach</a>
+  <a class="heading-3" href="#story">Meet Travis</a>
+  <a class="btn btn-gold button-md" href="#contact">Begin a conversation <i class="ph-light ph-arrow-up-right" aria-hidden="true"></i></a>
+</div>
+
+<main id="main">
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media" aria-hidden="true"><img src="assets/hero-studio.jpg" width="2400" height="1350" alt="" fetchpriority="high"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div>
+      <p class="eyebrow caption-3 enter">Columbus, Ohio · Private fitness consulting</p>
+      <h1 class="display enter" id="hero-title">A higher standard.<br>A more personal<br><em>path forward.</em></h1>
+      <p class="lede body-lg enter">Concierge fitness consulting for exceptional spaces and the people who bring them to life. Personal attention, guided by modern body composition data.</p>
+      <div class="hero-cta enter">
+        <a class="btn btn-gold button-md" href="#contact">Discuss your goals <i class="ph-light ph-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="btn btn-line button-md" href="#services">Explore our services</a>
+      </div>
+      <p class="settings caption-3 enter"><span>Gyms &amp; studios</span><span>Hospitality</span><span>Private clients</span></p>
+    </div>
+    <aside class="proof-card enter" aria-label="Travis's own body fat progress">
+      <div class="proof-top caption-3"><span class="live-dot">Travis's own progress</span><span>InBody</span></div>
+      <div class="proof-num"><span class="big tnum" data-count-from="23.5" data-count-to="17.4">23.5</span><span class="title-2">%</span><span class="from body-6 tnum">23.5%</span></div>
+      <p class="body-6 muted">Body fat, measured from June to September 2026.</p>
+      <svg class="spark" viewBox="0 0 300 72" preserveAspectRatio="none" aria-hidden="true">
+        <path class="area" d="M4 10 C 70 14, 100 26, 120 30 S 230 58, 296 64 L 296 72 L 4 72 Z"/>
+        <path class="line" d="M4 10 C 70 14, 100 26, 120 30 S 230 58, 296 64"/>
+        <circle cx="296" cy="64" r="4"/>
+      </svg>
+      <div class="proof-foot caption-5"><span>June</span><span>July 9</span><span>September</span></div>
+    </aside>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track caption-3">
+    <span>Gyms &amp; studios</span><span>Hotels &amp; hospitality</span><span>Private clients</span><span>Body composition scans</span><span>AI assisted planning</span><span>In person &amp; remote</span>
+    <span>Gyms &amp; studios</span><span>Hotels &amp; hospitality</span><span>Private clients</span><span>Body composition scans</span><span>AI assisted planning</span><span>In person &amp; remote</span>
+  </div>
+</div>
+
+<!-- Statement -->
+<section aria-labelledby="statement-title">
+  <div class="container statement">
+    <p class="eyebrow caption-3 reveal">Purposeful movement. Personal attention.</p>
+    <div class="reveal" data-delay="1">
+      <h2 class="heading-1" id="statement-title">Better fitness begins with <em>understanding.</em></h2>
+      <p class="body-lg">Your space, your people, your goals. We start by listening, then shape recommendations around what matters to you, from a more engaging guest experience to a more consistent personal routine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="light" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="reveal">
+        <p class="eyebrow caption-3">01 · Who we serve</p>
+        <h2 class="heading-1" id="services-title">Three settings.<br>One <em>personal</em> approach.</h2>
+      </div>
+      <p class="body-lg muted reveal" data-delay="1">Considered support, tailored to the way you work, welcome and live.</p>
+    </div>
+
+    <article class="service" aria-labelledby="svc-1">
+      <div class="photo reveal"><img src="assets/service-studio.jpg" width="1279" height="1600" loading="lazy" alt="Members training on rowing machines in a warmly lit boutique studio"><div class="cover" aria-hidden="true"></div></div>
+      <div class="reveal" data-delay="1">
+        <span class="num" aria-hidden="true">01</span>
+        <h3 class="heading-2" id="svc-1">Gyms &amp; studios</h3>
+        <p class="body-lg">Give your members more reasons to return. Refine your programming, strengthen your service experience and find the right professional support.</p>
+        <ul class="body-3">
+          <li><i class="ph-light ph-clipboard-text" aria-hidden="true"></i>Service &amp; programming review</li>
+          <li><i class="ph-light ph-sliders-horizontal" aria-hidden="true"></i>Customized program recommendations</li>
+          <li><i class="ph-light ph-users-three" aria-hidden="true"></i>Professional talent sourcing</li>
+        </ul>
+        <a class="text-link body-5" href="#contact">Elevate your member experience <i class="ph-light ph-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </article>
+
+    <article class="service" aria-labelledby="svc-2">
+      <div class="photo reveal"><img src="assets/service-hotel.jpg" width="1279" height="1600" loading="lazy" alt="A sunlit hotel fitness suite with a treadmill by a tall window and rolled towels on a brass shelf"><div class="cover" aria-hidden="true"></div></div>
+      <div class="reveal" data-delay="1">
+        <span class="num" aria-hidden="true">02</span>
+        <h3 class="heading-2" id="svc-2">Hotels &amp; hospitality</h3>
+        <p class="body-lg">Make fitness a thoughtful part of the stay. Develop an experience that reflects your property's standards and your guests' needs.</p>
+        <ul class="body-3">
+          <li><i class="ph-light ph-magnifying-glass" aria-hidden="true"></i>Fitness experience assessment</li>
+          <li><i class="ph-light ph-bed" aria-hidden="true"></i>Guest focused program design</li>
+          <li><i class="ph-light ph-users-three" aria-hidden="true"></i>Professional talent sourcing</li>
+        </ul>
+        <a class="text-link body-5" href="#contact">Reimagine your guest experience <i class="ph-light ph-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </article>
+
+    <article class="service" aria-labelledby="svc-3">
+      <div class="photo reveal"><img src="assets/service-private.jpg" width="1279" height="1600" loading="lazy" alt="A coach guiding a client's elbow during a seated cable row in a private studio"><div class="cover" aria-hidden="true"></div></div>
+      <div class="reveal" data-delay="1">
+        <span class="num" aria-hidden="true">03</span>
+        <h3 class="heading-2" id="svc-3">Private clients</h3>
+        <p class="body-lg">Build a routine that belongs in your life. Explore your goals with personal attention, practical guidance and a focus on consistency.</p>
+        <ul class="body-3">
+          <li><i class="ph-light ph-target" aria-hidden="true"></i>Fitness &amp; lifestyle goal setting</li>
+          <li><i class="ph-light ph-chart-line-down" aria-hidden="true"></i>Body composition tracking</li>
+          <li><i class="ph-light ph-handshake" aria-hidden="true"></i>Ongoing accountability &amp; support</li>
+        </ul>
+        <a class="text-link body-5" href="#contact">Find your path forward <i class="ph-light ph-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Tagline -->
+<section class="tagline" aria-label="Our belief">
+  <div class="container">
+    <p class="heading-1" data-words>Meaningful change begins with patience, personal attention and a plan that fits <span data-gold>real life.</span></p>
+  </div>
+</section>
+
+<!-- Technology -->
+<section id="technology" aria-labelledby="tech-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="reveal">
+        <p class="eyebrow caption-3">02 · Modern tools</p>
+        <h2 class="heading-1" id="tech-title">Measured progress.<br><em>Human</em> judgment.</h2>
+      </div>
+      <p class="body-lg muted reveal" data-delay="1">The numbers show what is changing. Travis decides what to do about it, with you.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="photo reveal"><img src="assets/data-still-life.jpg" width="1800" height="1350" loading="lazy" alt="A tablet showing a body composition chart on a walnut bench beside a kettlebell, a fitness band and a glass of water"><div class="cover" aria-hidden="true"></div></div>
+      <div class="tools">
+        <div class="tool reveal"><span class="ico"><i class="ph-light ph-scan" aria-hidden="true"></i></span><div><h3 class="title-1">Body composition scans</h3><p class="body-3">InBody and DEXA scans show what a scale cannot: body fat, lean mass and where change is really happening.</p></div></div>
+        <div class="tool reveal" data-delay="1"><span class="ico"><i class="ph-light ph-watch" aria-hidden="true"></i></span><div><h3 class="title-1">Wearable and training data</h3><p class="body-3">Steps, sleep and sessions from the devices you already use, gathered in one place.</p></div></div>
+        <div class="tool reveal" data-delay="2"><span class="ico"><i class="ph-light ph-sparkle" aria-hidden="true"></i></span><div><h3 class="title-1">AI assisted planning</h3><p class="body-3">AI tools turn your numbers and goals into a clear weekly plan. Travis reviews every recommendation before it reaches you.</p></div></div>
+        <div class="tool reveal" data-delay="3"><span class="ico"><i class="ph-light ph-arrows-clockwise" aria-hidden="true"></i></span><div><h3 class="title-1">Regular check ins</h3><p class="body-3">Progress is reviewed together, and the plan adapts as your life and goals change.</p></div></div>
+      </div>
+    </div>
+
+    <div class="progress reveal" data-observe>
+      <div class="progress-head">
+        <div>
+          <p class="eyebrow caption-3">Proof, measured</p>
+          <h3 class="heading-3">Travis's own numbers.</h3>
+        </div>
+        <div class="progress-stats">
+          <div class="stat"><div class="v tnum"><span data-count-from="0" data-count-to="6.1">6.1</span><small> pts</small></div><p class="l caption-2">Lower body fat</p></div>
+          <div class="stat"><div class="v">A</div><p class="l caption-2">DEXA category rating</p></div>
+        </div>
+      </div>
+      <svg class="chart" viewBox="0 0 900 300" role="img" aria-labelledby="chart-desc">
+        <desc id="chart-desc">Body fat measured by InBody: 23.5 percent in June 2026, 21.1 percent on July 9 when 16:8 intermittent fasting began, a DEXA scan in August with an A category rating, and 17.4 percent in September 2026.</desc>
+        <g class="grid">
+          <line x1="40" y1="42" x2="880" y2="42"/><text x="0" y="46">24%</text>
+          <line x1="40" y1="109" x2="880" y2="109"/><text x="0" y="113">21%</text>
+          <line x1="40" y1="176" x2="880" y2="176"/><text x="0" y="180">18%</text>
+        </g>
+        <g class="axis"><text x="80" y="290" text-anchor="middle">June</text><text x="340" y="290" text-anchor="middle">July 9</text><text x="590" y="290" text-anchor="middle">August</text><text x="880" y="290" text-anchor="end">September</text></g>
+        <path class="area" d="M80 53 C 200 66, 280 92, 340 107 S 700 176, 840 189 L 840 260 L 80 260 Z"/>
+        <path class="curve" d="M80 53 C 200 66, 280 92, 340 107 S 700 176, 840 189"/>
+        <g class="dexa"><line x1="590" y1="30" x2="590" y2="260"/><text x="602" y="40">DEXA · A RATING</text></g>
+        <g class="pt p1"><circle class="ring" cx="80" cy="53" r="7"/><text x="96" y="40">23.5%</text></g>
+        <g class="pt p2"><circle class="ring" cx="340" cy="107" r="7"/><text x="356" y="96">21.1%</text><text class="note" x="326" y="138" text-anchor="end">16:8 fasting begins</text></g>
+        <g class="pt p3"><circle class="ring" cx="840" cy="189" r="7"/><text x="836" y="168" text-anchor="end">17.4%</text></g>
+      </svg>
+      <p class="fine caption-5">Body fat by InBody scan, June to September 2026, as shared by Travis. Individual results vary.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Approach -->
+<section class="approach" id="approach" aria-labelledby="approach-title">
+  <div class="container">
+    <div class="sec-head" style="margin-bottom:0">
+      <div class="reveal">
+        <p class="eyebrow caption-3">03 · The approach</p>
+        <h2 class="heading-1" id="approach-title">Intentional from the<br><em>first conversation.</em></h2>
+      </div>
+      <p class="body-lg muted reveal" data-delay="1">One focused project or an ongoing relationship. The scope follows your needs.</p>
+    </div>
+    <div class="steps" role="list" data-observe>
+      <span class="fill" aria-hidden="true"></span>
+      <div class="step reveal" role="listitem"><span class="dot">i</span><h3 class="heading-5">Listen closely.</h3><p class="body-3">Understand your goals, your current experience and what is getting in the way.</p></div>
+      <div class="step reveal" role="listitem" data-delay="1"><span class="dot">ii</span><h3 class="heading-5">Shape the plan.</h3><p class="body-3">Develop clear priorities and practical recommendations for your facility or personal routine.</p></div>
+      <div class="step reveal" role="listitem" data-delay="2"><span class="dot">iii</span><h3 class="heading-5">Support the progress.</h3><p class="body-3">Review what is working and adapt the approach as your needs evolve.</p></div>
+    </div>
+    <div class="approach-foot reveal">
+      <p class="title-2">Every engagement begins with a conversation.</p>
+      <a class="btn btn-gold button-md" href="#contact">Inquire about a tailored engagement <i class="ph-light ph-arrow-up-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Meet Travis -->
+<section class="light" id="story" aria-labelledby="story-title">
+  <div class="container story-grid">
+    <figure class="reveal">
+      <div class="photo"><img src="assets/travis-studio.jpg" width="1199" height="1500" loading="lazy" alt="Travis, founder of Travis Fitness Consulting, smiling in a black cap and T shirt in a private training studio"><div class="cover" aria-hidden="true"></div></div>
+      <figcaption class="caption-5">Concept retouch of Travis's own photo: new background and lighting, same Travis.</figcaption>
+    </figure>
+    <div class="story">
+      <div class="reveal">
+        <p class="eyebrow caption-3">04 · Meet Travis</p>
+        <h2 class="heading-1" id="story-title">Starting over.<br><em>Moving forward.</em></h2>
+        <p class="sub title-1">A personal journey. A purpose beyond myself.</p>
+      </div>
+      <h3 class="title-2 reveal">The experience behind the intention.</h3>
+      <div class="story-body body-lg reveal">
+        <p>After a hip replacement in October 2022, I rebuilt my fitness one consistent step at a time. Swimming, water aerobics and regular gym sessions became part of a sustainable routine.</p>
+        <p>In June 2026, I started tracking my progress with regular body composition scans. That month, an InBody scan measured my body fat at 23.5%. On July 9th, I began intermittent fasting on a 16:8 schedule, starting at 21.1%. In August, I had a DEXA scan, the gold standard for body composition testing, and received an A category rating.</p>
+        <p>By September 2026, my body fat had dropped to 17.4% on InBody, a total loss of over six percentage points in just a few months.</p>
+      </div>
+      <div class="milestones">
+        <div class="milestone reveal"><p class="k caption-3">October 2022</p><p class="v">Hip replacement</p><p class="d body-6">The restart. Swimming, water aerobics and the gym.</p></div>
+        <div class="milestone reveal" data-delay="1"><p class="k caption-3">September 2026</p><p class="v tnum">17.4% body fat</p><p class="d body-6">Down from 23.5% in June, measured by InBody.</p></div>
+      </div>
+      <div class="photo pool reveal"><img src="assets/pool-dawn.jpg" width="1800" height="1200" loading="lazy" alt="Swimmers doing laps in a quiet indoor pool at dawn"><div class="cover" aria-hidden="true"></div></div>
+      <div class="story-body body-lg reveal" style="margin-top:var(--s-500)">
+        <p>That journey shaped my belief that meaningful change begins with patience, personal attention and a plan that fits real life.</p>
+        <p>Today, I'm building Travis Fitness Consulting to bring that same thoughtful approach to gyms, hotels and individuals in Columbus, with remote support available beyond the city.</p>
+      </div>
+      <div class="signoff reveal"><span class="sig">Travis</span><span class="caption-3 muted">Founder, Travis Fitness Consulting</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <p class="eyebrow caption-3">Your next chapter</p>
+      <h2 class="heading-1" id="contact-title">Let's build<br><em>what comes next.</em></h2>
+      <p class="lede body-lg">Tell us a little about yourself and what you have in mind. Every engagement begins with a conversation.</p>
+      <ul class="details body-3">
+        <li><i class="ph-light ph-map-pin" aria-hidden="true"></i>Based in Columbus, Ohio</li>
+        <li><i class="ph-light ph-globe-simple" aria-hidden="true"></i>In person consulting &amp; remote support</li>
+        <li><i class="ph-light ph-sliders" aria-hidden="true"></i>Custom engagements</li>
+        <li><i class="ph-light ph-envelope-simple" aria-hidden="true"></i><a href="mailto:travis@travisfitnessconsulting.com">travis@travisfitnessconsulting.com</a></li>
+      </ul>
+    </div>
+    <div class="form-card reveal" data-delay="1">
+      <p class="preview-note body-6"><i class="ph-light ph-eye" aria-hidden="true"></i><span><strong>Preview of the inquiry form.</strong> This concept does not send anything. To reach Travis today, use the form on <a href="https://www.travisfitnessconsulting.com/#contact">travisfitnessconsulting.com</a>.</span></p>
+      <form id="inquiry" novalidate>
+        <div class="fields">
+          <div class="field">
+            <label class="caption-3" for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="field-error caption-5" id="e-name">Enter your name.</p>
+          </div>
+          <div class="field">
+            <label class="caption-3" for="f-email">Email address</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+            <p class="field-error caption-5" id="e-email">Enter an email address like name@example.com.</p>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-gold button-md" type="submit">Get more information <i class="ph-light ph-arrow-up-right" aria-hidden="true"></i></button>
+          <span class="caption-2 muted">Preview only. Nothing is sent.</span>
+        </div>
+        <div class="form-result body-6" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <div>
+      <a class="brand" href="#top"><span class="wm">TRAVIS</span><span class="sub">FITNESS CONSULTING</span></a>
+      <p class="caption-2 muted">Personal attention. Purposeful progress.</p>
+    </div>
+    <nav class="caption-1" aria-label="Footer">
+      <a href="#services">Who we serve</a>
+      <a href="#technology">Technology</a>
+      <a href="#story">Meet Travis</a>
+      <span>© 2026 Travis Fitness Consulting</span>
+    </nav>
+  </div>
+  <p class="container caption-5" style="margin-top:var(--s-300);color:var(--ivory-3)">Concept imagery generated for this review. Not final photography.</p>
+</footer>
+
+<script>
+(function(){
+  var doc=document.documentElement, body=document.body;
+  body.classList.remove('no-js'); doc.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Hero entrance, then a slow drift on the photo */
+  var hero=document.querySelector('.hero'), heroImg=hero.querySelector('.hero-media img');
+  setTimeout(function(){ hero.classList.add('loaded'); }, 60);
+  if(!reduce) setTimeout(function(){ heroImg.classList.add('drift'); }, 2500);
+
+  /* Counters */
+  function countUp(el, delay){
+    var from=parseFloat(el.getAttribute('data-count-from')), to=parseFloat(el.getAttribute('data-count-to'));
+    if(reduce){ el.textContent=to.toFixed(1); return; }
+    el.textContent=from.toFixed(1);
+    setTimeout(function(){
+      var start=null, dur=2200;
+      function tick(t){ if(!start) start=t; var p=Math.min((t-start)/dur,1); var e=1-Math.pow(1-p,3); el.textContent=(from+(to-from)*e).toFixed(1); if(p<1) requestAnimationFrame(tick); }
+      requestAnimationFrame(tick);
+    }, delay||0);
+  }
+  countUp(document.querySelector('.proof-num .big'), 1300);
+
+  /* Reveals, once each */
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(!e.isIntersecting) return;
+      e.target.classList.add('is-in'); io.unobserve(e.target);
+      e.target.querySelectorAll && e.target.querySelectorAll('.stat [data-count-to]').forEach(function(n){ countUp(n, 500); });
+    });
+  }, {rootMargin:'0px 0px -10% 0px', threshold:0.08});
+  document.querySelectorAll('.reveal,[data-observe]').forEach(function(el){ io.observe(el); });
+
+  /* Tagline: words light up one at a time as they cross a line at 62% of the viewport */
+  var tag=document.querySelector('[data-words]');
+  if(tag){
+    var goldText=tag.querySelector('[data-gold]').textContent;
+    var plain=tag.textContent.replace(goldText,'').trim().split(/\s+/);
+    var html=plain.map(function(w){ return '<span class="w">'+w+'</span>'; });
+    goldText.trim().split(/\s+/).forEach(function(w){ html.push('<span class="w gold">'+w+'</span>'); });
+    tag.innerHTML=html.join(' ');
+    var spans=tag.querySelectorAll('.w');
+    var ticking=false;
+    var update=function(){
+      var line=window.innerHeight*0.62;
+      spans.forEach(function(s){ s.classList.toggle('on', reduce || s.getBoundingClientRect().top < line); });
+      ticking=false;
+    };
+    window.addEventListener('scroll', function(){ if(!ticking){ ticking=true; requestAnimationFrame(update); } }, {passive:true});
+    update();
+  }
+
+  /* Nav: settle up once the page scrolls, and mark the current section */
+  var sentinel=document.createElement('div'); sentinel.style.cssText='position:absolute;top:0;height:80px;width:1px'; body.prepend(sentinel);
+  new IntersectionObserver(function(es){ body.classList.toggle('scrolled', !es[0].isIntersecting); }).observe(sentinel);
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sio=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false'); }); } });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  ['services','technology','approach','story','contact'].forEach(function(id){ var s=document.getElementById(id); if(s) sio.observe(s); });
+
+  /* Mobile menu */
+  var toggle=document.querySelector('.menu-toggle'), menu=document.getElementById('mobile-menu'), mlinks=menu.querySelectorAll('a');
+  mlinks.forEach(function(a,i){ a.style.transitionDelay=Math.min(i*60,400)+'ms'; });
+  function setMenu(open){ body.classList.toggle('menu-open',open); toggle.setAttribute('aria-expanded',open); toggle.setAttribute('aria-label',open?'Close menu':'Open menu'); menu.setAttribute('aria-hidden',!open); doc.style.overflow=open?'hidden':''; }
+  toggle.addEventListener('click', function(){ setMenu(!body.classList.contains('menu-open')); });
+  mlinks.forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') setMenu(false); });
+
+  /* Inquiry form preview: checks the fields, sends nothing */
+  var form=document.getElementById('inquiry'), result=form.querySelector('.form-result');
+  var checks={'f-name':function(v){ return v.trim().length>1; }, 'f-email':function(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }};
+  function check(id){ var el=document.getElementById(id), ok=checks[id](el.value); el.closest('.field').classList.toggle('invalid',!ok); el.setAttribute('aria-invalid',!ok); return ok; }
+  Object.keys(checks).forEach(function(id){ document.getElementById(id).addEventListener('blur', function(){ if(this.value) check(id); }); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var bad=Object.keys(checks).filter(function(id){ return !check(id); });
+    if(bad.length){ document.getElementById(bad[0]).focus(); result.classList.remove('show'); return; }
+    form.reset();
+    result.innerHTML='<strong>Not sent. This is a design preview.</strong> To reach Travis, use the form on <a href="https://www.travisfitnessconsulting.com/#contact">travisfitnessconsulting.com</a> or email <a href="mailto:travis@travisfitnessconsulting.com">travis@travisfitnessconsulting.com</a>.';
+    result.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
